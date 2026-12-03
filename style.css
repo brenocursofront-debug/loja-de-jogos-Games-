@@ -2075,3 +2075,96 @@ body { isolation: isolate; }
     margin-top: 8px;
   }
 }
+
+
+/* Ajustes de altura e navegação para telas pequenas */
+@media (max-width: 720px) {
+  /* Mantém a capa do destaque em 16:9 e deixa o texto aumentar o card sem cortes. */
+  .stage {
+    aspect-ratio: auto;
+    min-height: 0;
+    padding-top: 56.25%;
+  }
+  .stage .art-fill {
+    inset: 0 0 auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .stage::after {
+    inset: 0 0 auto;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .stage-info {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    padding: 18px;
+  }
+
+  /* Evita que os nomes dos links quebrem em várias linhas no cabeçalho mobile. */
+  .nav {
+    flex: 1 1 100%;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: none;
+  }
+  .nav::-webkit-scrollbar {
+    display: none;
+  }
+  .nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  /* Permite que o bloco de ordenação se reorganize sem empurrar a página para o lado. */
+  .steam-controls > div:last-child {
+    min-width: 0;
+    flex-wrap: wrap;
+    gap: 8px !important;
+  }
+  .steam-controls select {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .steam-spotlight-title {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+  .steam-spotlight-title h2 {
+    min-width: 0;
+    flex: 1 1 220px;
+    line-height: 1.2;
+  }
+  .steam-spotlight-badge {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav a {
+    padding-inline: 7px;
+    font-size: 14px;
+  }
+  .steam-spotlight {
+    padding: 14px;
+  }
+  .steam-spotlight-title {
+    flex-direction: column;
+  }
+  .steam-spotlight-title h2 {
+    flex: auto;
+    font-size: 20px;
+  }
+  .steam-spotlight-badge {
+    align-self: flex-start;
+  }
+  .steam-spotlight-info h3 {
+    font-size: 22px;
+  }
+}
