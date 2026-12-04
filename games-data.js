@@ -25,34 +25,34 @@
       img: "https://cdn.cloudflare.steamstatic.com/steam/apps/2195250/header.jpg"
     },
     {
-      id: "fifa27",
-      title: "EA SPORTS FC 27 (FIFA 27)",
-      dev: "EA Sports",
-      genres: ["Esportes", "Simulação", "Cooperativo"],
-      platforms: ["PC", "PlayStation", "Xbox"],
-      price: 379.90,
-      off: 10,
-      rating: 95,
-      year: 2026,
-      feat: 1,
-      short: "A nova fronteira do futebol virtual com física neural e imersão total nos estádios.",
-      desc: "Antecipe o futuro do esporte rei com EA SPORTS FC 27. Iluminação volumétrica dinâmica de última geração, capturas de movimentos milimétricas em tempo real, torcidas hiper-reativas e novas ligas de futebol feminino e masculino totalmente integradas.",
-      img: "https://cdn.cloudflare.steamstatic.com/steam/apps/2669320/header.jpg"
-    },
-    {
-      id: "gta6",
-      title: "Grand Theft Auto VI",
-      dev: "Rockstar Games",
-      genres: ["Ação", "Aventura"],
-      platforms: ["PC", "PlayStation", "Xbox"],
-      price: 399.90,
+      id: "supermarioworld",
+      title: "SUPER MARIO WORLD",
+      dev: "NINTENDO",
+      genres: ["Estratégia", "Parkour", "Aventura"],
+      platforms: ["PC", "PlayStation", "Xbox", "SNES9"],
+      price: 9.99,
       off: 0,
       rating: 99,
       year: 2026,
       feat: 1,
+      short: "Um jogo para passar o tempo, afim de desenvolver estratégias para passar de cada fase e desbloquear novos níveis.",
+      desc: "Super Mario World é um clássico jogo eletrônico de plataforma 2D lançado pela Nintendo em novembro de 1990 para o Super Nintendo Entertainment System (SNES), acompanhando a estreia do console. Na aventura, Mario e Luigi viajam pela Dinosaur Land para resgatar a Princesa Toadstool (Peach) das garras de Bowser e dos Koopalings.",
+      img: "https://i.pinimg.com/originals/5b/95/2a/5b952a47c093ae43d90cbf6a1f668e06.gif"
+    },
+    {
+      id: "gta6",
+      title: "Grand Theft Auto VI (GTA 6)",
+      dev: "Rockstar Games",
+      genres: ["Ação", "Aventura"],
+      platforms: ["PC", "PlayStation", "Xbox"],
+      price: 699.90,
+      off: 30,
+      rating: 98,
+      year: 2026,
+      feat: 1,
       short: "Retorne a Vice City no maior e mais revolucionário mundo aberto da história dos games.",
       desc: "Entre na pele de Lucia e Jason no coração vibrante de Vice City e no ensolarado estado de Leonida. Um nível incomparável de simulação urbana, assaltos espetaculares, física gráfica de ponta e narrativa cinematográfica.",
-      img: "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
+      img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAsBjeNzFIMwuw-cMUtGn5KFjUjoJNdHFctYAtPvSR8g&s=10"
     },
     {
       id: "eldenring",
@@ -493,18 +493,18 @@
     },
     {
       id: "eclipz-maze",
-      title: "PAC-MAN",
+      title: "PAC-MAN (1980)",
       dev: "Eclipz Studio",
       genres: ["Arcade", "Ação"],
       platforms: ["PC", "Web", "Mobile"],
-      price: 0,
-      off: 0,
-      rating: 0,
+      price: 50,
+      off: 100,
+      rating: 100,
       year: 2026,
       feat: 0,
       short: "Coma todas as pastilhas, escape dos fantasmas e vire o jogo com as pílulas de poder.",
       desc: "Reviva o clássico PAC-MAN no navegador: percorra o labirinto, coma cada pastilha, pegue as pílulas de poder e devore os fantasmas antes que o efeito acabe.",
-      img: "assets/pacman-cover.svg"
+      img: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394160/ss_ab90c3f65d81d8287d115ec0d5b5d43930f5bebf.1920x1080.jpg?t=1654679168"
     }
   ];
 
