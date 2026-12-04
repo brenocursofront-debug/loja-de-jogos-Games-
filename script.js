@@ -573,6 +573,14 @@
     },
 
     play: function (id) {
+      if (id === "eclipz-maze") {
+        if (!has(state.owned, id) || !has(state.installed, id)) {
+          toast("Adquira e instale o jogo antes de jogar.");
+          return;
+        }
+        location.href = "jogar-eclipz.html";
+        return;
+      }
       toast(BY_ID[id].title + " é um jogo fictício. Esta é só uma demonstração.");
     }
   };

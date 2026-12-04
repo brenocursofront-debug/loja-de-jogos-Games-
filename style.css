@@ -639,6 +639,10 @@ select {
 .card .art img {
   transition: filter .25s ease;
 }
+.card .art .art-img {
+  object-fit: cover;
+  object-position: center;
+}
 .card:hover .art img {
   filter: brightness(1.08) saturate(1.08);
 }

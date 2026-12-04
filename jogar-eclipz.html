@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1118">
+  <title>Jogar PAC-MAN | Eclipz Games</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .game-page { max-width: 1100px; margin: 0 auto; padding: 32px 16px 64px; }
+    .game-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: clamp(16px, 3vw, 28px); }
+    .game-frame-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 240px; margin-top: 20px; overflow: hidden; border-radius: 10px; background: #070b10; }
+    .game-frame-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .game-fallback { margin: 14px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); }
+    .game-help { color: var(--muted); line-height: 1.7; }
+    .game-help strong { color: var(--fg); }
+    @media (max-width: 600px) { .game-frame-wrap { min-height: 200px; } }
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap top-in"><a class="brand" href="index.html"><img src="logo.svg" alt=""><span class="cor_da_letra">Eclipz Games</span></a><nav class="nav"><a href="jogos.html">Catálogo</a><a href="index.html#biblioteca">Biblioteca</a></nav></div></header>
+  <main class="game-page">
+    <section class="game-panel" aria-labelledby="game-title">
+      <p><a href="jogos.html">← Voltar ao catálogo</a></p>
+      <h1 id="game-title">PAC-MAN</h1>
+      <p class="game-help">Coma todas as pastilhas e evite os fantasmas. As pílulas de poder permitem devorá-los por alguns instantes. Use <strong>WASD</strong> ou as <strong>setas</strong>; em telas sensíveis ao toque, use os controles exibidos pelo jogo.</p>
+      <div class="game-frame-wrap">
+        <iframe src="https://eclipzmaze-h6bxijm5.manus.game" title="PAC-MAN" allow="fullscreen; gamepad" allowfullscreen></iframe>
+      </div>
+      <p class="game-fallback" role="status">O jogo está em implantação e ainda pode não carregar. Tente novamente mais tarde.</p>
+    </section>
+  </main>
+</body>
+</html>

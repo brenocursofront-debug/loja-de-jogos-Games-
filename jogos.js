@@ -154,6 +154,7 @@
   }
 
   function reviewLabel(rating) {
+    if (rating === 0) return "Ainda sem avaliações";
     if (rating >= 95) return "Extremamente Positivas (" + rating + "%)";
     if (rating >= 88) return "Muito Positivas (" + rating + "%)";
     if (rating >= 80) return "Positivas (" + rating + "%)";
@@ -344,7 +345,11 @@
     const isWish = has(state.wish, g.id);
 
     let actionBtn = "";
-    if (isOwned) {
+    if (isOwned && g.id === "eclipz-maze") {
+      actionBtn = has(state.installed, g.id)
+        ? '<a class="steam-buy-btn" href="jogar-eclipz.html" style="padding: 7px 12px; font-size: 13px; text-decoration:none;"><i class="fa-solid fa-play"></i> Jogar</a>'
+        : '<button class="steam-buy-btn" data-act="install" data-id="' + g.id + '" style="padding: 7px 12px; font-size: 13px;"><i class="fa-solid fa-download"></i> Instalar</button>';
+    } else if (isOwned) {
       actionBtn = '<button class="btn" disabled style="padding: 7px 12px; font-size: 13px; background: var(--surface-2); color: var(--muted);"><i class="fa-solid fa-check"></i> Na Biblioteca</button>';
     } else if (inCart) {
       actionBtn = '<button class="btn ghost" data-act="openCart" style="padding: 7px 12px; font-size: 13px;"><i class="fa-solid fa-bag-shopping"></i> No Carrinho</button>';
@@ -389,7 +394,11 @@
     const isWish = has(state.wish, g.id);
 
     let actionBtn = "";
-    if (isOwned) {
+    if (isOwned && g.id === "eclipz-maze") {
+      actionBtn = has(state.installed, g.id)
+        ? '<a class="steam-buy-btn" href="jogar-eclipz.html" style="padding: 6px 10px; font-size: 12px; text-decoration:none;"><i class="fa-solid fa-play"></i> Jogar</a>'
+        : '<button class="steam-buy-btn" data-act="install" data-id="' + g.id + '" style="padding: 6px 10px; font-size: 12px;"><i class="fa-solid fa-download"></i> Instalar</button>';
+    } else if (isOwned) {
       actionBtn = '<button class="btn" disabled style="padding: 6px 10px; font-size: 12px; background: var(--surface-2); color: var(--muted);"><i class="fa-solid fa-check"></i> Na Biblioteca</button>';
     } else if (inCart) {
       actionBtn = '<button class="btn ghost" data-act="openCart" style="padding: 6px 10px; font-size: 12px;"><i class="fa-solid fa-bag-shopping"></i> No Carrinho</button>';
@@ -494,7 +503,11 @@
     const isWish = has(state.wish, g.id);
 
     let buyHtml = "";
-    if (isOwned) {
+    if (isOwned && g.id === "eclipz-maze") {
+      buyHtml = has(state.installed, g.id)
+        ? '<a class="steam-buy-btn" href="jogar-eclipz.html" style="text-decoration:none;"><i class="fa-solid fa-play"></i> Jogar</a>'
+        : '<button class="steam-buy-btn" data-act="install" data-id="' + g.id + '"><i class="fa-solid fa-download"></i> Instalar</button>';
+    } else if (isOwned) {
       buyHtml = '<button class="btn" disabled><i class="fa-solid fa-check"></i> Já na sua Biblioteca</button>';
     } else if (inCart) {
       buyHtml = '<button class="btn ghost" data-act="openCart"><i class="fa-solid fa-bag-shopping"></i> No Carrinho (Abrir)</button>';
@@ -634,6 +647,12 @@
         openModal(id);
       } else if (act === "buy") {
         addToCart(id);
+      } else if (act === "install" && id === "eclipz-maze" && has(state.owned, id)) {
+        if (!has(state.installed, id)) state.installed.push(id);
+        save();
+        renderCatalog();
+        if (state.modalId === id) openModal(id);
+        toast("PAC-MAN foi instalado.");
       } else if (act === "removeFromCart") {
         removeFromCart(id);
       } else if (act === "wish") {

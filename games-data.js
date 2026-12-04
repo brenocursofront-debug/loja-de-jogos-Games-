@@ -490,6 +490,21 @@
       short: "Batalhas de cartas em arenas dinâmicas de 3 minutos em tempo real.",
       desc: "Monte decks estratégicos com príncipes, gigantes e feitiços para derrubar a torre do rei adversário em duelos rápidos e eletrizantes.",
       img: "https://files.manuscdn.com/search-media/310519663106396397/qPTzU8GlZcYeFonaEIz6tK/na9TVHFybSTUgCLGvSaJ3i.jpg"
+    },
+    {
+      id: "eclipz-maze",
+      title: "PAC-MAN",
+      dev: "Eclipz Studio",
+      genres: ["Arcade", "Ação"],
+      platforms: ["PC", "Web", "Mobile"],
+      price: 0,
+      off: 0,
+      rating: 0,
+      year: 2026,
+      feat: 0,
+      short: "Coma todas as pastilhas, escape dos fantasmas e vire o jogo com as pílulas de poder.",
+      desc: "Reviva o clássico PAC-MAN no navegador: percorra o labirinto, coma cada pastilha, pegue as pílulas de poder e devore os fantasmas antes que o efeito acabe.",
+      img: "assets/pacman-cover.svg"
     }
   ];
 

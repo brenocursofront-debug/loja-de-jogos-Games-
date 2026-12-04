@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215" role="img" aria-label="PAC-MAN clássico: personagem amarelo e fantasmas coloridos em um labirinto azul">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#05051a"/><stop offset="1" stop-color="#101044"/></linearGradient>
+    <pattern id="maze" width="92" height="58" patternUnits="userSpaceOnUse">
+      <path d="M6 6h80v18H35v24H6zM47 35h39v17H47z" fill="none" stroke="#3434ff" stroke-width="3"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="460" height="215" rx="14" fill="url(#bg)"/>
+  <rect x="10" y="10" width="440" height="195" rx="10" fill="url(#maze)" opacity=".72"/>
+  <g fill="#fff1c7"><circle cx="42" cy="106" r="3"/><circle cx="76" cy="106" r="3"/><circle cx="110" cy="106" r="3"/><circle cx="144" cy="106" r="3"/><circle cx="310" cy="106" r="3"/><circle cx="344" cy="106" r="3"/></g>
+  <circle cx="230" cy="107" r="61" fill="#ffe000" opacity=".28" filter="url(#glow)"/>
+  <path d="M230 107 L286 75 A64 64 0 1 0 286 139 Z" fill="#ffdf00" stroke="#fff184" stroke-width="3"/>
+  <g transform="translate(320 91)"><path d="M0 44V19a20 20 0 0 1 40 0v25l-10-8-10 8-10-8z" fill="#f22f3d"/><ellipse cx="13" cy="20" rx="5" ry="7" fill="white"/><ellipse cx="27" cy="20" rx="5" ry="7" fill="white"/><circle cx="14" cy="22" r="2.5" fill="#12205b"/><circle cx="28" cy="22" r="2.5" fill="#12205b"/></g>
+  <g transform="translate(366 91)"><path d="M0 44V19a20 20 0 0 1 40 0v25l-10-8-10 8-10-8z" fill="#ff91c8"/><ellipse cx="13" cy="20" rx="5" ry="7" fill="white"/><ellipse cx="27" cy="20" rx="5" ry="7" fill="white"/><circle cx="14" cy="22" r="2.5" fill="#12205b"/><circle cx="28" cy="22" r="2.5" fill="#12205b"/></g>
+  <g transform="translate(320 145) scale(.82)"><path d="M0 44V19a20 20 0 0 1 40 0v25l-10-8-10 8-10-8z" fill="#25d9e6"/><ellipse cx="13" cy="20" rx="5" ry="7" fill="white"/><ellipse cx="27" cy="20" rx="5" ry="7" fill="white"/><circle cx="14" cy="22" r="2.5" fill="#12205b"/><circle cx="28" cy="22" r="2.5" fill="#12205b"/></g>
+  <g transform="translate(366 145) scale(.82)"><path d="M0 44V19a20 20 0 0 1 40 0v25l-10-8-10 8-10-8z" fill="#ff9d31"/><ellipse cx="13" cy="20" rx="5" ry="7" fill="white"/><ellipse cx="27" cy="20" rx="5" ry="7" fill="white"/><circle cx="14" cy="22" r="2.5" fill="#12205b"/><circle cx="28" cy="22" r="2.5" fill="#12205b"/></g>
+  <circle cx="42" cy="175" r="5" fill="#fff4ad"/><circle cx="82" cy="175" r="5" fill="#fff4ad"/>
+</svg>
