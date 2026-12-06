@@ -33,10 +33,10 @@
       price: 9.99,
       off: 0,
       rating: 99,
-      year: 1990,
+      year: 1991,
       feat: 1,
       short: "Explore Dinosaur Land, atravesse fases cheias de desafios e resgate a Princesa Peach.",
-      desc: "Super Mario World é um clássico jogo eletrônico de plataforma 2D lançado pela Nintendo em novembro de 1990 para o Super Nintendo Entertainment System (SNES), acompanhando a estreia do console. Na aventura, Mario e Luigi viajam pela Dinosaur Land para resgatar a Princesa Toadstool (Peach) das garras de Bowser e dos Koopalings.",
+      desc: "Super Mario World é um clássico jogo de plataforma 2D. Foi lançado no Japão em novembro de 1990 para o Super Famicom e chegou à América do Norte em 1991, acompanhando o lançamento do Super Nintendo Entertainment System (SNES). Na aventura, Mario e Luigi viajam pela Dinosaur Land para resgatar a Princesa Peach de Bowser e dos Koopalings.",
       img: "https://i.pinimg.com/originals/5b/95/2a/5b952a47c093ae43d90cbf6a1f668e06.gif"
     },
     {
@@ -500,7 +500,7 @@
       price: 50,
       off: 100,
       rating: 100,
-      year: 2026,
+      year: 1980,
       feat: 0,
       short: "Coma todas as pastilhas, escape dos fantasmas e vire o jogo com as pílulas de poder.",
       desc: "Reviva o clássico PAC-MAN no navegador: percorra o labirinto, coma cada pastilha, pegue as pílulas de poder e devore os fantasmas antes que o efeito acabe.",
