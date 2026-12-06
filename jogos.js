@@ -145,6 +145,8 @@
           return '<span title="Xbox"><i class="fa-brands fa-xbox"></i></span>';
         case "Switch":
           return '<span title="Nintendo Switch"><i class="fa-solid fa-gamepad"></i></span>';
+        case "SNES":
+          return '<span title="Super Nintendo Entertainment System"><i class="fa-solid fa-gamepad"></i></span>';
         case "Mobile":
           return '<span title="Dispositivos Móveis"><i class="fa-solid fa-mobile-screen"></i></span>';
         default:
@@ -262,7 +264,7 @@
     if (state.tab === "mais-vendidos" && g.rating < 90) {
       return false;
     }
-    if (state.tab === "gratis" && g.price !== 0) {
+    if (state.tab === "gratis" && g.final > 0) {
       return false;
     }
 
@@ -272,7 +274,7 @@
     }
 
     // 3. Preço
-    if (state.price === "free" && g.price !== 0) return false;
+    if (state.price === "free" && g.final > 0) return false;
     if (state.price === "under50" && (g.final > 50 || g.price === 0)) return false;
     if (state.price === "under150" && g.final > 150) return false;
     if (state.price === "under250" && g.final > 250) return false;

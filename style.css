@@ -2066,9 +2066,19 @@ body { isolation: isolate; }
   }
 }
 @media (max-width: 650px) {
+  .steam-layout > *,
+  .steam-main,
+  .steam-controls,
+  .steam-list,
+  .steam-row {
+    min-width: 0;
+  }
   .steam-row {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
+  }
+  .steam-row-details {
+    width: 100%;
   }
   .steam-row-capsule {
     width: 100%;

@@ -95,14 +95,14 @@
     ? window.ECLIPZ_GAMES
     : DEFAULT_GAMES;
 
-  const PLATFORMS = ["PC", "PlayStation", "Xbox", "Switch", "Mobile"];
+  const PLATFORMS = ["PC", "PlayStation", "Xbox", "Switch", "Mobile", "SNES"];
 
   const CHIPS = [
     { id: "todos", label: "Todos" }, { id: "promo", label: "Em promoção" }, { id: "desejos", label: "Desejados" }
   ].concat(PLATFORMS.map(function (p) { return { id: "plat:" + p, label: p }; })).concat([
     { id: "Esportes", label: "Esportes (FIFA)" }, { id: "Ação", label: "Ação" }, { id: "RPG", label: "RPG" }, { id: "Aventura", label: "Aventura" },
     { id: "Estratégia", label: "Estratégia" }, { id: "Corrida", label: "Corrida" }, { id: "Simulação", label: "Simulação" },
-    { id: "Cooperativo", label: "Cooperativo" }, { id: "Indie", label: "Indie" }
+    { id: "Cooperativo", label: "Cooperativo" }, { id: "Indie", label: "Indie" }, { id: "Plataforma", label: "Plataforma" }
   ]);
 
   // Índice por id, caminho da imagem e preço final já com desconto

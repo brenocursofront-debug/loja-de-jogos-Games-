@@ -9,9 +9,11 @@
   <style>
     .game-page { max-width: 1100px; margin: 0 auto; padding: 32px 16px 64px; }
     .game-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: clamp(16px, 3vw, 28px); }
-    .game-frame-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 240px; margin-top: 20px; overflow: hidden; border-radius: 10px; background: #070b10; }
-    .game-frame-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    .game-fallback { margin: 14px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); }
+    .game-launch { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr); gap: 24px; align-items: center; margin-top: 20px; padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); }
+    .game-launch img { width: 100%; display: block; border-radius: 10px; }
+    .game-launch-copy { color: var(--muted); line-height: 1.7; }
+    .game-launch-btn { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+    @media (max-width: 700px) { .game-launch { grid-template-columns: 1fr; } }
     .game-help { color: var(--muted); line-height: 1.7; }
     .game-help strong { color: var(--fg); }
     @media (max-width: 600px) { .game-frame-wrap { min-height: 200px; } }
@@ -24,10 +26,13 @@
       <p><a href="jogos.html">← Voltar ao catálogo</a></p>
       <h1 id="game-title">PAC-MAN</h1>
       <p class="game-help">Coma todas as pastilhas e evite os fantasmas. As pílulas de poder permitem devorá-los por alguns instantes. Use <strong>WASD</strong> ou as <strong>setas</strong>; em telas sensíveis ao toque, use os controles exibidos pelo jogo.</p>
-      <div class="game-frame-wrap">
-        <iframe src="https://eclipzmaze-h6bxijm5.manus.game" title="PAC-MAN" allow="fullscreen; gamepad" allowfullscreen></iframe>
+      <div class="game-launch">
+        <img src="assets/pacman-cover.svg" alt="PAC-MAN e fantasmas em um labirinto azul">
+        <div>
+          <p class="game-launch-copy">Abra o jogo diretamente para iniciar uma partida. Isso evita bloqueios de armazenamento de alguns navegadores no modo incorporado.</p>
+          <a class="btn game-launch-btn" href="https://eclipzmaze-h6bxijm5.manus.game/" target="_blank" rel="noopener noreferrer">Jogar PAC-MAN <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-      <p class="game-fallback" role="status">O jogo está em implantação e ainda pode não carregar. Tente novamente mais tarde.</p>
     </section>
   </main>
 </body>
